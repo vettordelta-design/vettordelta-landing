@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade — Vettor Delta</title>
+    <meta name="description"
+        content="Política de Privacidade da Vettor Delta. Saiba como coletamos, usamos e protegemos seus dados em conformidade com a LGPD.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Política de Privacidade — Vettor Delta">
+    <meta property="og:description"
+        content="Saiba como coletamos, usamos e protegemos seus dados em conformidade com a LGPD.">
+    <meta property="og:url" content="https://www.vettordelta.com.br/privacidade.html">
+    <meta property="og:image" content="https://www.vettordelta.com.br/assets/og-image.jpg">
+    <meta property="og:site_name" content="Vettor Delta">
+    <meta property="og:locale" content="pt_BR">
+    <link rel="canonical" href="https://www.vettordelta.com.br/privacidade.html">
+    <link rel="icon" type="image/x-icon" href="assets/icone.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="assets/site.webmanifest">
+    <meta name="theme-color" content="#23162A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --roxo-escuro: #23162A;
+            --roxo-azulado: #524B6A;
+            --roxo-avermelhado: #874F68;
+            --bege-claro: #E7C59F;
+            --amarelo-neon: #ECFE30;
+            --bg-primary: var(--roxo-escuro);
+            --bg-tertiary: #2D1F38;
+            --bg-card: rgba(82, 75, 106, 0.25);
+            --text-primary: var(--bege-claro);
+            --text-secondary: #C9B89A;
+            --text-muted: #9D8FAE;
+            --accent: var(--amarelo-neon);
+            --accent-soft: rgba(236, 254, 48, 0.15);
+            --border: rgba(231, 197, 159, 0.12);
+            --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            --radius: 16px;
+            --max-width: 800px;
+            --font-display: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--amarelo-neon);
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 2px solid var(--amarelo-neon);
+            outline-offset: 2px;
+            border-radius: 4px;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .legal-header {
+            background: linear-gradient(135deg, var(--roxo-escuro) 0%, var(--roxo-azulado) 100%);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .legal-header h1 {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 5vw, 2.6rem);
+            font-weight: 800;
+            color: var(--amarelo-neon);
+            margin-bottom: 0.5rem;
+        }
+
+        .legal-header p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .legal-content {
+            padding: 60px 0 80px;
+        }
+
+        .legal-content h2 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--bege-claro);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .legal-content h2:first-child {
+            margin-top: 0;
+        }
+
+        .legal-content h3 {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--amarelo-neon);
+            margin-top: 1.5rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .legal-content p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .legal-content ul {
+            list-style: none;
+            margin-bottom: 1rem;
+            padding-left: 0;
+        }
+
+        .legal-content ul li {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+
+        .legal-content ul li::before {
+            content: '▸';
+            color: var(--amarelo-neon);
+            position: absolute;
+            left: 0;
+        }
+
+        .legal-content strong {
+            color: var(--bege-claro);
+        }
+
+        .legal-footer {
+            border-top: 1px solid var(--border);
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .legal-footer p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .legal-footer a {
+            font-size: 0.85rem;
+            color: var(--amarelo-neon);
+        }
+
+        @media (max-width: 768px) {
+            .legal-header {
+                padding: 100px 0 40px;
+            }
+
+            .legal-content {
+                padding: 40px 0 60px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="legal-header">
+        <div class="container">
+            <h1>Política de Privacidade</h1>
+            <p>Última atualização: 15 de agosto de 2026</p>
+        </div>
+    </header>
+    <main class="legal-content">
+        <div class="container">
+            <p>A Vettor Delta valoriza sua privacidade e está comprometida em proteger seus dados pessoais em
+                conformidade com a <strong>Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD)</strong>. Esta
+                Política descreve como coletamos, usamos, armazenamos e compartilhamos suas informações.</p>
+            <h2>1. Dados que Coletamos</h2>
+            <p>Coletamos as seguintes informações quando você interage com nosso site ou adquire nossos produtos:</p>
+            <h3>1.1 Dados fornecidos por você</h3>
+            <ul>
+                <li><strong>Nome completo</strong> — para personalização e identificação</li>
+                <li><strong>E-mail</strong> — para comunicação e envio de materiais</li>
+                <li><strong>Telefone/WhatsApp</strong> — para suporte e comunicação</li>
+                <li><strong>Dados de pagamento</strong> — processados exclusivamente pela plataforma de pagamento (não
+                    armazenamos dados de cartão)</li>
+            </ul>
+            <h3>1.2 Dados coletados automaticamente</h3>
+            <ul>
+                <li><strong>Endereço IP</strong> e tipo de dispositivo</li>
+                <li><strong>Cookies e tecnologias similares</strong> — para análise de tráfego e melhoria da experiência
+                </li>
+                <li><strong>Dados de navegação</strong> — páginas visitadas, tempo de permanência, origem do acesso</li>
+            </ul>
+            <h2>2. Como Usamos Seus Dados</h2>
+            <p>Seus dados pessoais são utilizados para as seguintes finalidades:</p>
+            <ul>
+                <li><strong>Fornecimento do serviço</strong> — entrega de módulos, materiais em PDF e acesso a conteúdo
+                </li>
+                <li><strong>Comunicação</strong> — suporte, avisos importantes e informações sobre novos módulos</li>
+                <li><strong>Processamento de pagamentos</strong> — confirmação e gestão de transações</li>
+                <li><strong>Análise e melhoria</strong> — entendimento de como o site é usado para otimizar a
+                    experiência</li>
+                <li><strong>Marketing</strong> — envio de conteúdos e ofertas (apenas com seu consentimento)</li>
+            </ul>
+            <h2>3. Cookies e Tecnologias de Rastreamento</h2>
+            <p>Utilizamos cookies para analisar tráfego e melhorar sua experiência. Ao clicar em "Aceitar" no banner de
+                cookies, você consente com o uso das seguintes tecnologias:</p>
+            <ul>
+                <li><strong>Meta Pixel (Facebook/Instagram)</strong> — para medir a eficácia de anúncios e campanhas
+                </li>
+                <li><strong>Google Analytics 4</strong> — para análise de tráfego e comportamento do usuário</li>
+            </ul>
+            <p>Você pode recusar o uso de cookies a qualquer momento clicando em "Recusar" no banner de consentimento.
+                Seu consentimento é armazenado por 180 dias, após os quais solicitaremos nova autorização.</p>
+            <h2>4. Compartilhamento de Dados</h2>
+            <p>Não vendemos nem alugamos seus dados pessoais. Compartilhamos informações apenas nas seguintes situações:
+            </p>
+            <ul>
+                <li><strong>Plataforma de pagamento</strong> — dados necessários para processar transações</li>
+                <li><strong>Plataforma de e-mail marketing</strong> — para envio de materiais e comunicações</li>
+                <li><strong>Obrigação legal</strong> — quando exigido por autoridade competente ou lei</li>
+            </ul>
+            <h2>5. Base Legal para o Tratamento</h2>
+            <p>O tratamento dos seus dados pessoais é fundamentado nas seguintes bases legais previstas pela LGPD:</p>
+            <ul>
+                <li><strong>Consentimento</strong> (Art. 7º, I) — para cookies e marketing</li>
+                <li><strong>Execução de contrato</strong> (Art. 7º, V) — para fornecimento dos produtos adquiridos</li>
+                <li><strong>Legítimo interesse</strong> (Art. 7º, IX) — para análise e melhoria do serviço</li>
+                <li><strong>Cumprimento de obrigação legal</strong> (Art. 7º, II) — para obrigações fiscais e contábeis
+                </li>
+            </ul>
+            <h2>6. Seus Direitos como Titular (LGPD — Art. 18)</h2>
+            <p>Conforme a LGPD, você tem os seguintes direitos sobre seus dados pessoais:</p>
+            <ul>
+                <li><strong>Confirmação de tratamento</strong> — saber se tratamos seus dados</li>
+                <li><strong>Acesso aos dados</strong> — obter cópia das informações que possuímos</li>
+                <li><strong>Correção</strong> — solicitar correção de dados incompletos ou inexatos</li>
+                <li><strong>Eliminação</strong> — solicitar a exclusão de seus dados</li>
+                <li><strong>Portabilidade</strong> — receber seus dados em formato estruturado</li>
+                <li><strong>Revogação de consentimento</strong> — retirar consentimento a qualquer momento</li>
+                <li><strong>Informação sobre compartilhamento</strong> — saber com quem seus dados foram compartilhados
+                </li>
+            </ul>
+            <h2>7. Como Exercer Seus Direitos</h2>
+            <p>Para exercer qualquer um dos direitos listados acima, envie um e-mail para
+                <strong>vettordelta@gmail.com</strong> com o assunto "Solicitação LGPD". Responderemos em até 15
+                dias úteis.
+            </p>
+            <h2>8. Segurança dos Dados</h2>
+            <p>Adotamos medidas técnicas e organizacionais para proteger seus dados pessoais contra acessos não
+                autorizados, alteração, divulgação ou destruição. Estas medidas incluem:</p>
+            <ul>
+                <li>Criptografia na transmissão de dados (HTTPS/TLS)</li>
+                <li>Controle de acesso restrito a dados pessoais</li>
+                <li>Revisão periódica de práticas de segurança</li>
+            </ul>
+            <h2>9. Retenção de Dados</h2>
+            <p>Mantemos seus dados pessoais apenas pelo tempo necessário para cumprir as finalidades descritas nesta
+                Política ou conforme exigido por lei. Dados de clientes são mantidos por <strong>5 anos</strong> após a
+                última interação, para fins fiscais e legais.</p>
+            <h2>10. Transferência Internacional de Dados</h2>
+            <p>Algumas ferramentas que utilizamos (como Google Analytics e Meta Pixel) podem processar dados em
+                servidores localizados fora do Brasil. Esses provedores estão sujeitos a suas próprias políticas de
+                privacidade e medidas de segurança.</p>
+            <h2>11. Crianças e Adolescentes</h2>
+            <p>Nosso serviço não é direcionado a menores de 18 anos. Não coletamos intencionalmente dados de crianças ou
+                adolescentes sem o consentimento dos pais ou responsáveis legais.</p>
+            <h2>12. Alterações nesta Política</h2>
+            <p>Esta Política de Privacidade pode ser atualizada periodicamente. Recomendamos que você revise esta página
+                regularmente. A data da última atualização está indicada no topo deste documento.</p>
+            <h2>13. Contato</h2>
+            <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento dos seus dados, entre em
+                contato:</p>
+            <ul>
+                <li><strong>E-mail:</strong> vettordelta@gmail.com</li>
+                <li><strong>Instagram:</strong> <a href="https://instagram.com/vettordelta" target="_blank"
+                        rel="noopener noreferrer">@vettordelta</a></li>
+                <li><strong>WhatsApp:</strong> <a href="https://wa.me/553784032620" target="_blank"
+                        rel="noopener noreferrer">Clique aqui para falar conosco</a></li>
+            </ul>
+            <h2>14. Encarregado de Dados (DPO)</h2>
+            <p>Para questões relacionadas à proteção de dados, o Encarregado pelo Tratamento de Dados Pessoais (DPO) da
+                Vettor Delta pode ser contatado através do e-mail <strong>vettordelta@gmail.com</strong>.</p>
+        </div>
+    </main>
+    <footer class="legal-footer">
+        <div class="container">
+            <p>© 2026 Vettor Delta. Todos os direitos reservados.</p>
+            <p><a href="index.html">← Voltar para o site</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
